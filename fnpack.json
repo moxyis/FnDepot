@@ -4,7 +4,7 @@
     "name": "MoxYI",
     "author": "moxyis",
     "homepage": "https://github.com/moxyis/FnDepot",
-    "description": "飞牛 fnOS 第三方应用仓库：V2 应用源，提供现有应用和 MySQL 原生管理工具。"
+    "description": "飞牛 fnOS 第三方应用仓库，包含现有应用、MySQL 管理工具及方舟下载器。"
   },
   "apps": {
     "fpk-napcatqq": {
@@ -19,11 +19,10 @@
       "icon_url": "./fpk-napcatqq/ICON.PNG",
       "readme_url": "./fpk-napcatqq/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "NapNeko",
       "run_as": "package",
       "install_type": "root",
-      "is_docker": false,
+      "is_docker": true,
       "service_port": "",
       "preview_urls": [
         "./fpk-napcatqq/Preview/ScreenShot_2025-12-01_045435_944.png",
@@ -51,7 +50,9 @@
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fpk-dnsmgr": {
       "display_name": "彩虹聚合DNS管理系统",
@@ -65,19 +66,19 @@
       "icon_url": "./fpk-dnsmgr/ICON.PNG",
       "readme_url": "./fpk-dnsmgr/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "消失的彩虹",
       "run_as": "package",
       "install_type": "root",
-      "is_docker": false,
+      "is_docker": true,
       "service_port": "",
       "releases": {
         "2.19": {
           "changelog": "迁移至 FnDepot V2 应用源；沿用原有 2.19 安装包。",
           "packages": {
             "all": {
-              "download_url": "./fpk-dnsmgr/fpk-dnsmgr.fpk",
-              "size": 19830
+              "download_url": "https://raw.githubusercontent.com/moxyis/FnDepot/1e6ae5163b6a1aa11d580d081062f7d491f8f7d3/fpk-dnsmgr/fpk-dnsmgr.fpk",
+              "size": 19830,
+              "sha256": "e71c40d5bbfbb1915e96515e6e771a19e56ef0f6f050008266f562ac442ae407"
             }
           }
         },
@@ -101,7 +102,9 @@
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fpk-zflie": {
       "display_name": "ZFile",
@@ -179,7 +182,7 @@
       "display_name": "PanIndex",
       "desc": "简易网盘目录列表，支持本地目录、天翼云盘、阿里云盘、115 网盘、OneDrive 等存储。原应用说明标注默认账户 admin / PanIndex，首次登录请修改。",
       "platform": [
-        "all"
+        "x86"
       ],
       "categories": [
         "系统工具"
@@ -187,8 +190,7 @@
       "icon_url": "./fpk-panindex/ICON.PNG",
       "readme_url": "./fpk-panindex/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "PanIndex",
       "run_as": "package",
       "install_type": "root",
       "is_docker": false,
@@ -201,13 +203,16 @@
         "3.1.5": {
           "changelog": "迁移至 FnDepot V2 应用源；沿用原有 3.1.5 安装包。",
           "packages": {
-            "all": {
+            "x86": {
               "download_url": "./fpk-panindex/fpk-panindex.fpk",
-              "size": 15823956
+              "size": 15823956,
+              "sha256": "3b78a08dffb97de1fa6f6a7e22d5c9ae47b0e314e1daa3b8bde760ce5ef71e4f"
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fpk-cloudreve": {
       "display_name": "Cloudreve",
@@ -222,8 +227,7 @@
       "icon_url": "./fpk-cloudreve/ICON.PNG",
       "readme_url": "./fpk-cloudreve/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "Cloudreve",
       "run_as": "package",
       "install_type": "root",
       "is_docker": false,
@@ -236,12 +240,14 @@
           "changelog": "迁移至 FnDepot V2 应用源；沿用原有 4.18.0 安装包。",
           "packages": {
             "x86": {
-              "download_url": "./fpk-cloudreve/fpk-cloudreve_x86.fpk",
-              "size": 37421581
+              "download_url": "https://raw.githubusercontent.com/moxyis/FnDepot/bbba97c2850547fc8c586d8d232c753899389943/fpk-cloudreve/fpk-cloudreve_x86.fpk",
+              "size": 37421581,
+              "sha256": "fc35c682c8b583a16a3c94745ac44e2dad65112f041bc4bcda6d3156ccc24773"
             },
             "arm": {
-              "download_url": "./fpk-cloudreve/fpk-cloudreve_arm.fpk",
-              "size": 35248630
+              "download_url": "https://raw.githubusercontent.com/moxyis/FnDepot/bbba97c2850547fc8c586d8d232c753899389943/fpk-cloudreve/fpk-cloudreve_arm.fpk",
+              "size": 35248630,
+              "sha256": "9806e7e27426b28a3236e39ba2e47f8b8ae645308b7b13ccf2fb4b5387a27178"
             }
           }
         },
@@ -260,13 +266,15 @@
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fpk-oneapi": {
       "display_name": "One API",
       "desc": "统一管理和分发多种大模型 API，支持 OpenAI、Azure、Claude、Gemini、DeepSeek、豆包、通义千问等。原应用说明标注默认账户 root / 123456，部署后请修改。",
       "platform": [
-        "all"
+        "x86"
       ],
       "categories": [
         "AI赋能"
@@ -274,32 +282,34 @@
       "icon_url": "./fpk-oneapi/ICON.PNG",
       "readme_url": "./fpk-oneapi/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "songquanpeng",
       "run_as": "package",
       "install_type": "root",
-      "is_docker": false,
+      "is_docker": true,
       "service_port": "",
       "preview_urls": [
         "./fpk-oneapi/Preview/233837954-ae6683aa-5c4f-429f-a949-6645a83c9490.png"
       ],
       "releases": {
-        "0.0.1": {
-          "changelog": "迁移至 FnDepot V2 应用源；沿用原有 0.0.1 安装包。",
+        "1.0.0": {
+          "changelog": "校正索引版本号：以实际 FPK manifest 的 1.0.0 为准。",
           "packages": {
-            "all": {
+            "x86": {
               "download_url": "./fpk-oneapi/fpk-oneapi.fpk",
-              "size": 37415
+              "size": 37415,
+              "sha256": "d6c0239b806adda5d87471cafffd6557b6ce55b91743a3f13980085c7a16bb8c"
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fpk-xianyu": {
       "display_name": "闲鱼管理系统",
       "desc": "闲鱼自动回复与管理系统，支持多账户管理、自动发货及商品管理。原应用说明标注默认账户 admin / admin123，首次登录请修改。",
       "platform": [
-        "all"
+        "x86"
       ],
       "categories": [
         "系统工具"
@@ -307,11 +317,10 @@
       "icon_url": "./fpk-xianyu/ICON.PNG",
       "readme_url": "./fpk-xianyu/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "闲鱼管理系统",
       "run_as": "package",
       "install_type": "",
-      "is_docker": false,
+      "is_docker": true,
       "service_port": "",
       "preview_urls": [
         "./fpk-xianyu/Preview/ScreenShot_2026-01-15_065653_760.png",
@@ -321,13 +330,16 @@
         "0.0.1": {
           "changelog": "迁移至 FnDepot V2 应用源；沿用原有 0.0.1 安装包。",
           "packages": {
-            "all": {
+            "x86": {
               "download_url": "./fpk-xianyu/fpk-xianyu.fpk",
-              "size": 18875
+              "size": 18875,
+              "sha256": "422e2cc12290af75201bfbc9624d19787428e1c1759e75f98c9d54d5ccc940d2"
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fnnas_MySQL": {
       "display_name": "MySQL",
@@ -339,11 +351,10 @@
         "编程开发"
       ],
       "icon_url": "https://www.mysql.com/common/logos/logo-mysql-170x115.png",
-      "readme_url": "./fnnas_MySQL/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
       "maintainer": "520yxl",
       "maintainer_url": "https://club.fnnas.com/forum.php?mod=viewthread&tid=73763",
-      "run_as": "root",
+      "run_as": "package",
       "install_type": "root",
       "is_docker": false,
       "service_port": "",
@@ -353,7 +364,41 @@
           "os_min_version": "1.1.3100",
           "packages": {
             "all": {
-              "download_url": "./fnnas_MySQL/fnnas_MySQL.fpk"
+              "download_url": "./fnnas_MySQL/fnnas_MySQL.fpk",
+              "size": 1812262,
+              "sha256": "882d373409ae42d1be7b9136755e22a04bc73a2061670b320ecee66194998f7d"
+            }
+          }
+        }
+      }
+    },
+    "fnsdownload": {
+      "display_name": "方舟下载器",
+      "desc": "飞牛 fnOS 原生多引擎下载器，支持 HTTP/HTTPS、迅雷、aria2、BT 和磁力下载，提供批量任务、后台下载及 NAS 种子选择。公开安装包不内置迅雷产品凭据，使用迅雷引擎需配置授权。",
+      "platform": [
+        "x86"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/520yxl/fnsdownload/v1.0.1/ICON_256.PNG",
+      "readme_url": "https://raw.githubusercontent.com/520yxl/fnsdownload/v1.0.1/README.md",
+      "bug_report_url": "https://github.com/520yxl/fnsdownload/issues",
+      "maintainer": "MoxYi",
+      "maintainer_url": "https://github.com/520yxl",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "",
+      "releases": {
+        "1.0.1": {
+          "changelog": "修复默认保存目录同步：新建下载读取 NAS 最新设置；单独选择目录仅影响本次任务；通用设置优先保存，不再被引擎设置错误阻断。",
+          "updated_at": "2026-11-30T02:16:18+08:00",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/520yxl/fnsdownload/releases/download/v1.0.1/ArkDownload-1.0.1-x86_64.fpk",
+              "sha256": "eee180dcb2f3ee9a837b460f6382681c804f1bd7d58dac51477faa011d9ba86b",
+              "size": 56721132
             }
           }
         }
