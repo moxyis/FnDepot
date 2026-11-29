@@ -52,7 +52,8 @@
         }
       },
       "distributor": "moxyis",
-      "distributor_url": "https://github.com/moxyis"
+      "distributor_url": "https://github.com/moxyis/",
+      "maintainer_url": "https://napcat.napneko.icu/"
     },
     "fpk-dnsmgr": {
       "display_name": "彩虹聚合DNS管理系统",
@@ -104,7 +105,8 @@
         }
       },
       "distributor": "moxyis",
-      "distributor_url": "https://github.com/moxyis"
+      "distributor_url": "https://github.com/moxyis",
+      "maintainer_url": "https://blog.cccyun.cn/"
     },
     "fpk-zflie": {
       "display_name": "ZFile",
@@ -119,8 +121,8 @@
       "icon_url": "./fpk-zflie/ICON.PNG",
       "readme_url": "./fpk-zflie/README.md",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
-      "maintainer": "moxyis",
-      "maintainer_url": "https://github.com/moxyis",
+      "maintainer": "zfile-dev",
+      "maintainer_url": "https://github.com/zfile-dev/zfile",
       "run_as": "package",
       "install_type": "root",
       "is_docker": false,
@@ -176,7 +178,9 @@
             }
           }
         }
-      }
+      },
+      "distributor": "moxyis",
+      "distributor_url": "https://github.com/moxyis"
     },
     "fpk-panindex": {
       "display_name": "PanIndex",
@@ -212,7 +216,8 @@
         }
       },
       "distributor": "moxyis",
-      "distributor_url": "https://github.com/moxyis"
+      "distributor_url": "https://github.com/moxyis",
+      "maintainer_url": "https://github.com/px-org/PanIndex"
     },
     "fpk-cloudreve": {
       "display_name": "Cloudreve",
@@ -268,7 +273,8 @@
         }
       },
       "distributor": "moxyis",
-      "distributor_url": "https://github.com/moxyis"
+      "distributor_url": "https://github.com/moxyis",
+      "maintainer_url": "https://cloudreve.org/"
     },
     "fpk-oneapi": {
       "display_name": "One API",
@@ -303,7 +309,8 @@
         }
       },
       "distributor": "moxyis",
-      "distributor_url": "https://github.com/moxyis"
+      "distributor_url": "https://github.com/moxyis",
+      "maintainer_url": "https://github.com/songquanpeng/one-api"
     },
     "fpk-xianyu": {
       "display_name": "闲鱼管理系统",
@@ -339,7 +346,8 @@
         }
       },
       "distributor": "moxyis",
-      "distributor_url": "https://github.com/moxyis"
+      "distributor_url": "https://github.com/moxyis",
+      "maintainer_url": "https://github.com/zhinianboke/xianyu-auto-reply"
     },
     "fnnas_MySQL": {
       "display_name": "MySQL",
