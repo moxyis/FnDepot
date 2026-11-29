@@ -1,7 +1,7 @@
 {
   "schema_version": "2",
   "source_info": {
-    "name": "MoxYI",
+    "name": "moxyis",
     "author": "moxyis",
     "homepage": "https://github.com/moxyis/FnDepot",
     "description": "飞牛 fnOS 第三方应用仓库，包含现有应用、MySQL 管理工具及方舟下载器。"
