@@ -382,14 +382,14 @@
     },
     "fnsdownload": {
       "display_name": "方舟下载器",
-      "desc": "飞牛 fnOS 原生多引擎下载器，支持 HTTP/HTTPS、迅雷、aria2、BT 和磁力下载，提供批量任务、后台下载及 NAS 种子选择。公开安装包不内置迅雷产品凭据，使用迅雷引擎需配置授权。",
+      "desc": "飞牛 fnOS 原生多引擎下载器，支持 HTTP/HTTPS、迅雷、aria2、BT 和磁力下载，提供批量任务、后台下载及 NAS 种子选择。",
       "platform": [
         "x86"
       ],
       "categories": [
         "系统工具"
       ],
-      "icon_url": "https://raw.githubusercontent.com/520yxl/fnsdownload/v1.0.1/ICON_256.PNG",
+      "icon_url": "https://raw.githubusercontent.com/520yxl/fnsdownload/v1.0.2/ICON_256.PNG",
       "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
       "maintainer": "moxyis",
       "maintainer_url": "https://github.com/moxyis",
@@ -398,14 +398,14 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "1.0.1": {
-          "changelog": "修复默认保存目录同步：新建下载读取 NAS 最新设置；单独选择目录仅影响本次任务；通用设置优先保存，不再被引擎设置错误阻断。",
-          "updated_at": "2026-11-30T02:16:18+08:00",
+        "1.0.2": {
+          "changelog": "修复卸载时应用数据未清理的问题：删除配置、任务记录、日志及引擎缓存，始终保留下载保存目录和其中的文件。",
+          "updated_at": "2026-11-30T03:10:07+08:00",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/520yxl/fnsdownload/releases/download/v1.0.1/ArkDownload-1.0.1-x86_64.fpk",
-              "sha256": "eee180dcb2f3ee9a837b460f6382681c804f1bd7d58dac51477faa011d9ba86b",
-              "size": 56721132
+              "download_url": "https://github.com/520yxl/fnsdownload/releases/download/v1.0.2/ArkDownload-1.0.2-x86_64.fpk",
+              "sha256": "a195fe7a103ad1711509c87dace845ef14deb93eb9bffe8cd1ce2db5cc6b9c5a",
+              "size": 56756150
             }
           }
         }
