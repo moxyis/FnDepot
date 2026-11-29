@@ -390,10 +390,9 @@
         "系统工具"
       ],
       "icon_url": "https://raw.githubusercontent.com/520yxl/fnsdownload/v1.0.1/ICON_256.PNG",
-      "readme_url": "https://raw.githubusercontent.com/520yxl/fnsdownload/v1.0.1/README.md",
-      "bug_report_url": "https://github.com/520yxl/fnsdownload/issues",
-      "maintainer": "MoxYi",
-      "maintainer_url": "https://github.com/520yxl",
+      "bug_report_url": "https://github.com/moxyis/FnDepot/issues",
+      "maintainer": "moxyis",
+      "maintainer_url": "https://github.com/moxyis",
       "run_as": "package",
       "install_type": "",
       "is_docker": false,
