@@ -207,6 +207,21 @@
               "sha256": "db91dc06c58525e1b41fd03fa502cd64df8c19e631455a632a726fa2fd2c7b4a"
             }
           }
+        },
+        "5.1.5": {
+          "changelog": "ZFile 官方 fnOS FPK 5.1.5",
+          "packages": {
+            "x86": {
+              "download_url": "./fpk-zflie/x86/fpk-zflie-x86-v5.1.5.fpk",
+              "size": 94024091,
+              "sha256": "7143c57330a28227074539928600492001b17326c685c40b7a815138ef56198e"
+            },
+            "arm": {
+              "download_url": "./fpk-zflie/arm/fpk-zflie-arm-v5.1.5.fpk",
+              "size": 95725862,
+              "sha256": "60127ba673d8ff24de11453ee5f8dd683af0647fa2455d4adaed379c023620d8"
+            }
+          }
         }
       },
       "distributor": "moxyis",
